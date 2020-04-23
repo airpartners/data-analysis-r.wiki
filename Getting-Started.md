@@ -4,7 +4,7 @@ Welcome to the R Data Analysis wiki! This guide will show you how to set up our 
 
 The CPC data is stored in our data Dropbox--you can ask Scott for access to this. Once you have access, the folder is divided into subfolders for each particular date/location of data collected; navigate to the folder for the particular dataset you're interested in, and there should be a subfolder named 'RasPi Data.' Within this folder there should be a `.csv` file with the logged data; save this file to your computer.
 
-## Setting up your environment
+## Software Setup
 
 ### Installing RStudio
 
@@ -29,3 +29,7 @@ This tells the script where to find the `.csv` containing the dataset (it's easi
 data_filename="data.csv"
 purifier_start_time="2020-02-027T11:40:00"
 ``` 
+
+## Running the analysis scripts
+
+Our R data analysis is contained in ![R Markdown](https://rmarkdown.rstudio.com/) (`.Rmd`) files. Within the folder you copied, there should be a file called `analysis.Rmd`. Open it up, click the dropdown next to the 'Run' button adn select 'Run All.' This will run all of the cells in the file and output the respective graphs!
