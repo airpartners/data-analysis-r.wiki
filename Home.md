@@ -2,11 +2,13 @@ Welcome to the Air Partners R data analysis wiki! This repo (`data-analysis-r`) 
 
 ## First Things First
 
-We recommend you start by looking at the [Getting Started](https://github.com/airpartners/data-analysis-r/wiki/Getting-Started) guide to get up and running with the existing code. If you're new to R and wanting to learn the specifics of the language, here are a few resources:
+We recommend you start by looking at the [[Getting Started]] guide to get up and running with the existing code. If you're new to R and wanting to learn the specifics of the language, here are a few resources:
 * [R for Data Science](https://r4ds.had.co.nz/) - also contains examples for plotting data with `ggplot`, which is an R plotting library that is useful to know
 * [Introduction to Statistical Learning](http://faculty.marshall.usc.edu/gareth-james/ISL/) - more focused on specific statistical methods, but the first few chapters have useful example code for loading and parsing data
 
-Once you've followed the steps in the Getting Started page and done some analysis, you can make the output easily viewable by publishing it within the repo, as described in the [Publishing Analysis](https://github.com/airpartners/data-analysis-r/wiki/Publishing-Analysis) page.
+The main statistic we've calculated is the indoor/outdoor UFP ratio; you can see exactly how we go about doing this in the [[Calculating UFP Ratios]] page.
+
+Once you've followed the steps in the Getting Started page and done some analysis, you can make the output easily viewable by publishing it within the repo, as described in the [[Publishing Analysis]] page.
 
 ## Next Steps for the Future
 
