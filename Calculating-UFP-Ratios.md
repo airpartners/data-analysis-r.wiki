@@ -1,0 +1,10 @@
+One useful statistical measure to obtain from the CPC data is the *indoor/outdoor particle ratio,* which is simply: 
+```
+indoor particle count/outdoor particle count
+```
+
+This ratio is a quick, useful measure of the efficacy of a HEPA purifier, since it helps control for the baseline outdoor UFP level (i.e., if there is a large increase in particles after a purifier is turned on, it might be reducing the concentration of particles relative to outside levels even if the absolute number of indoor particles goes up). 
+
+However, it's important to note that in our analysis, we can't *exactly* measure this ratio, because the CPC can only read from one source (indoor or outdoor) at a time. To get around this, the sensor box is setup to switch between indoor/outdoor measurement every 5 minutes (this time period was recommended by Scott, but is by no means set in stone)--the `valve` variable in the dataset records which source is currently being sampled, with `a`=indoor and `b`=outdoor. Then, to approximate the particle ratio, we average the particle count for each 5-minute period, and the indoor/outdoor ratio is calculated from adjacent time periods. That is, because we can't actually compare the indoor/outdoor particle counts from the same time, we are approximating based on time periods that are close together. However, this method is likely susceptible to large spikes/sudden changes in the particle count, especially within a 5-minute period. 
+
+A **next step** for this is to do more analysis of the standard deviations of particle counts within these 5-minute periods, in order to determine how much rapid changes in particle counts could be affecting indoor/outdoor ratios. It's worth doing some tests to see how switching the valve at a different interval (e.g. 1 minute) impacts the results obtained.
